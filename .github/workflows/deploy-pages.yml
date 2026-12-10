@@ -22,7 +22,7 @@ jobs:
         env:
           DOTNET_INSTALL_DIR: ${{ runner.temp }}/dotnet-sample
         with:
-          dotnet-version: '11.0.100'
+          dotnet-version: '11.0.101'
 
       - name: Install wasm-tools workload
         run: dotnet workload install wasm-tools
